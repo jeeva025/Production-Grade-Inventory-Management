@@ -1,0 +1,47 @@
+# =========================
+# FRONTEND - React / Vite
+# =========================
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# =========================
+# BACKEND - Spring Boot / Maven
+# =========================
+
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# Local Spring configuration
+backend/src/main/resources/application-local.properties
+backend/src/main/resources/application-local.yml
+
+# =========================
+# IDE
+# =========================
+
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# LOGS
+# =========================
+
+*.log
