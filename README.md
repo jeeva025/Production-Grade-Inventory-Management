@@ -95,14 +95,6 @@ The app opens at **http://localhost:3000**
 
 ---
 
-## 🔐 Default Login Credentials
-
-| Role | Email | Password |
-|------|-------|----------|
-| Admin | admin@inventory.com | admin123 |
-| Staff | staff@inventory.com | staff123 |
-
----
 
 ## 📡 API Reference
 
